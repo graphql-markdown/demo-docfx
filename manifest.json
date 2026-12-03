@@ -65,11 +65,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/operations/directives/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/operations/directives/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/operations/directives/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/operations/directives/toc.html"
         }
       },
       "version": ""
@@ -108,11 +108,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/operations/mutations/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/operations/mutations/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/operations/mutations/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/operations/mutations/toc.html"
         }
       },
       "version": ""
@@ -161,11 +161,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/operations/queries/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/operations/queries/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/operations/queries/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/operations/queries/toc.html"
         }
       },
       "version": ""
@@ -194,11 +194,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/operations/subscriptions/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/operations/subscriptions/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/operations/subscriptions/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/operations/subscriptions/toc.html"
         }
       },
       "version": ""
@@ -207,11 +207,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/operations/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/operations/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/operations/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/operations/toc.html"
         }
       },
       "version": ""
@@ -220,11 +220,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/toc.html"
         }
       },
       "version": ""
@@ -303,11 +303,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/types/directives/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/types/directives/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/types/directives/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/types/directives/toc.html"
         }
       },
       "version": ""
@@ -336,11 +336,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/types/enums/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/types/enums/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/types/enums/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/types/enums/toc.html"
         }
       },
       "version": ""
@@ -359,11 +359,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/types/inputs/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/types/inputs/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/types/inputs/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/types/inputs/toc.html"
         }
       },
       "version": ""
@@ -382,11 +382,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/types/interfaces/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/types/interfaces/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/types/interfaces/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/types/interfaces/toc.html"
         }
       },
       "version": ""
@@ -445,11 +445,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/types/objects/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/types/objects/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/types/objects/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/types/objects/toc.html"
         }
       },
       "version": ""
@@ -518,11 +518,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/types/scalars/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/types/scalars/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/types/scalars/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/types/scalars/toc.html"
         }
       },
       "version": ""
@@ -531,11 +531,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/types/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/types/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/types/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/types/toc.html"
         }
       },
       "version": ""
@@ -554,11 +554,11 @@
       "type": "Toc",
       "source_relative_path": "docs/graphql/types/unions/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/graphql/types/unions/toc.html"
-        },
         ".json": {
           "relative_path": "docs/graphql/types/unions/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/graphql/types/unions/toc.html"
         }
       },
       "version": ""
@@ -577,11 +577,11 @@
       "type": "Toc",
       "source_relative_path": "docs/toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "docs/toc.html"
-        },
         ".json": {
           "relative_path": "docs/toc.json"
+        },
+        ".html": {
+          "relative_path": "docs/toc.html"
         }
       },
       "version": ""
@@ -600,11 +600,11 @@
       "type": "Toc",
       "source_relative_path": "toc.yml",
       "output": {
-        ".html": {
-          "relative_path": "toc.html"
-        },
         ".json": {
           "relative_path": "toc.json"
+        },
+        ".html": {
+          "relative_path": "toc.html"
         }
       },
       "version": ""
